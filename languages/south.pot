@@ -1,22 +1,43 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the South package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
-#, fuzzy
+# Copyright (C) 2026 Colorlib
+# This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: South 1.0.0\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-16 18:42+0300\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Project-Id-Version: South 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/south\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
-"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"POT-Creation-Date: 2026-12-15T11:00:45+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: south\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "South"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://colorlib.com/wp/themes/south/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "South is a block theme for real-estate agencies, built from Colorlib's South template: a full-height hero slider with the property search overlapping it, property cards with their price, tag and facts, a rentals call to action, testimonials, the founder's note and a dark footer with office hours. With its companion plugin, South Listings, it lists homes with real fields (price, sale or rent, beds, baths, garages, floor area, address, features, gallery and agent) and a search that filters, sorts and pages with or without JavaScript. Eight colour palettes, five type pairings, visitor dark mode, an enquiry form and starter pages built on activation."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Colorlib"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://colorlib.com/"
+msgstr ""
 
 #: functions.php:90
 msgid "Previous"
@@ -112,7 +133,8 @@ msgstr ""
 msgid "Your Message"
 msgstr ""
 
-#: inc/enquiry.php:160 inc/listings.php:200
+#: inc/enquiry.php:160
+#: inc/listings.php:200
 msgid "Send Message"
 msgstr ""
 
@@ -125,9 +147,7 @@ msgid "Sending…"
 msgstr ""
 
 #: inc/enquiry.php:230
-msgid ""
-"Thank you, your message is with us. We will reply by email or phone within "
-"one working day."
+msgid "Thank you, your message is with us. We will reply by email or phone within one working day."
 msgstr ""
 
 #: inc/enquiry.php:231
@@ -139,9 +159,7 @@ msgid "That email address does not look right."
 msgstr ""
 
 #: inc/enquiry.php:233
-msgid ""
-"Sorry, the message could not be sent. Please call or email the office "
-"instead."
+msgid "Sorry, the message could not be sent. Please call or email the office instead."
 msgstr ""
 
 #: inc/enquiry.php:234
@@ -165,6 +183,8 @@ msgid "Property"
 msgstr ""
 
 #: inc/front-page-setup.php:35
+#: inc/starter-content.php:140
+#: inc/starter-screen.php:215
 msgid "Home"
 msgstr ""
 
@@ -224,7 +244,8 @@ msgstr[1] ""
 msgid "Search for your home"
 msgstr ""
 
-#: inc/listings.php:104 inc/listings.php:105
+#: inc/listings.php:104
+#: inc/listings.php:105
 msgid "Keyword"
 msgstr ""
 
@@ -232,7 +253,8 @@ msgstr ""
 msgid "Search"
 msgstr ""
 
-#: inc/scheme.php:96 inc/scheme.php:127
+#: inc/scheme.php:96
+#: inc/scheme.php:127
 msgid "Switch to dark mode"
 msgstr ""
 
@@ -240,17 +262,1324 @@ msgstr ""
 msgid "Switch to light mode"
 msgstr ""
 
+#: inc/starter-content.php:9
+msgid "Real estate agency"
+msgstr ""
+
+#: inc/starter-content.php:10
+msgid "Find your side of town"
+msgstr ""
+
+#: inc/starter-content.php:11
+msgid "Compare homes by neighborhood, commute and the small details that make a place feel right."
+msgstr ""
+
+#: inc/starter-content.php:12
+msgid "Arrange a viewing"
+msgstr ""
+
+#: inc/starter-content.php:13
+msgid "Two sides of the river"
+msgstr ""
+
+#: inc/starter-content.php:14
+msgid "Start on the west bank for leafy streets and garden plots. Cross the footbridge for compact homes near the train and markets."
+msgstr ""
+
+#: inc/starter-content.php:19
+msgid "Willow House"
+msgstr ""
+
+#: inc/starter-content.php:19
+msgid "$640000 · 3 beds · Garden"
+msgstr ""
+
+#: inc/starter-content.php:20
+msgid "Bridge Loft"
+msgstr ""
+
+#: inc/starter-content.php:20
+msgid "$425000 · 2 beds · River walk"
+msgstr ""
+
+#: inc/starter-content.php:21
+msgid "Park Terrace"
+msgstr ""
+
+#: inc/starter-content.php:21
+msgid "$515000 · 3 beds · Corner lot"
+msgstr ""
+
+#: inc/starter-content.php:24
+msgid "A single-story modern home lit from within at dusk"
+msgstr ""
+
+#: inc/starter-content.php:25
+#: inc/starter-content.php:50
+msgid "Half-timbered gables and a front lawn"
+msgstr ""
+
+#: inc/starter-content.php:26
+#: inc/starter-content.php:76
+msgid "High windows and a fireplace in an open loft"
+msgstr ""
+
+#: inc/starter-content.php:27
+#: inc/starter-content.php:128
+msgid "A townhouse with wall lights beside its garage"
+msgstr ""
+
+#: inc/starter-content.php:28
+#: inc/starter-content.php:49
+msgid "A white stairwell with oak treads, black railings and brass pendant lights"
+msgstr ""
+
+#: inc/starter-content.php:29
+#: inc/starter-content.php:129
+msgid "Jeremy Scott, a bearded man in a dark suit and red tie"
+msgstr ""
+
+#: inc/starter-content.php:34
+msgid "Independent agent"
+msgstr ""
+
+#: inc/starter-content.php:35
+msgid "A local guide to your next move"
+msgstr ""
+
+#: inc/starter-content.php:36
+msgid "From the first walk down a street to the final set of keys, work with one person who knows the neighborhood."
+msgstr ""
+
+#: inc/starter-content.php:37
+msgid "Meet your agent"
+msgstr ""
+
+#: inc/starter-content.php:38
+msgid "Saturday open homes"
+msgstr ""
+
+#: inc/starter-content.php:39
+msgid "Meet at the community garden for a short walk to three nearby homes. We finish by the high street to compare notes over coffee."
+msgstr ""
+
+#: inc/starter-content.php:44
+msgid "Cedar Cottage"
+msgstr ""
+
+#: inc/starter-content.php:44
+msgid "$375000 · 2 beds · Quiet lane"
+msgstr ""
+
+#: inc/starter-content.php:45
+msgid "Garden Flat"
+msgstr ""
+
+#: inc/starter-content.php:45
+msgid "$290000 · 1 bed · Patio"
+msgstr ""
+
+#: inc/starter-content.php:46
+msgid "Gable House"
+msgstr ""
+
+#: inc/starter-content.php:46
+msgid "$480000 · 3 beds · Garage"
+msgstr ""
+
+#: inc/starter-content.php:51
+#: inc/starter-content.php:77
+#: inc/starter-content.php:100
+msgid "An apartment with a garden outlook"
+msgstr ""
+
+#: inc/starter-content.php:52
+#: inc/starter-content.php:103
+#: inc/starter-content.php:126
+msgid "An open staircase with timber steps and a black handrail"
+msgstr ""
+
+#: inc/starter-content.php:53
+#: inc/starter-content.php:104
+#: inc/starter-content.php:125
+msgid "A white villa beside a swimming pool"
+msgstr ""
+
+#: inc/starter-content.php:54
+msgid "Maria Williams, smiling in glasses and a pale blue jacket as she reads her phone"
+msgstr ""
+
+#: inc/starter-content.php:59
+msgid "Rental homes"
+msgstr ""
+
+#: inc/starter-content.php:60
+msgid "A new lease on city life"
+msgstr ""
+
+#: inc/starter-content.php:61
+msgid "See monthly rents, compare floor plans and shortlist apartments close to your everyday stops."
+msgstr ""
+
+#: inc/starter-content.php:62
+msgid "Request a tour"
+msgstr ""
+
+#: inc/starter-content.php:63
+msgid "The daily commute"
+msgstr ""
+
+#: inc/starter-content.php:64
+msgid "Try the cycle path from the park to the station. The river bus offers a quieter route to the offices on the opposite bank."
+msgstr ""
+
+#: inc/starter-content.php:69
+msgid "Station Studio"
+msgstr ""
+
+#: inc/starter-content.php:69
+msgid "$1350 per month · 1 bed · Lift"
+msgstr ""
+
+#: inc/starter-content.php:70
+msgid "Canal Loft"
+msgstr ""
+
+#: inc/starter-content.php:70
+msgid "$2100 per month · 2 beds · Balcony"
+msgstr ""
+
+#: inc/starter-content.php:71
+msgid "Market Flat"
+msgstr ""
+
+#: inc/starter-content.php:71
+msgid "$1675 per month · 1 bed · Courtyard"
+msgstr ""
+
+#: inc/starter-content.php:74
+#: inc/starter-content.php:101
+msgid "Bright apartment living room with black armchairs"
+msgstr ""
+
+#: inc/starter-content.php:75
+msgid "The exterior of a modern apartment building"
+msgstr ""
+
+#: inc/starter-content.php:78
+msgid "A contemporary home seen from the garden"
+msgstr ""
+
+#: inc/starter-content.php:79
+msgid "Patrick Joe, smiling in a black suit and tie on a city street"
+msgstr ""
+
+#: inc/starter-content.php:84
+msgid "New development"
+msgstr ""
+
+#: inc/starter-content.php:85
+msgid "Life around a shared garden"
+msgstr ""
+
+#: inc/starter-content.php:86
+msgid "Explore the first collection of residences, from compact studios to rooftop homes with long views over the city."
+msgstr ""
+
+#: inc/starter-content.php:87
+msgid "Visit the show home"
+msgstr ""
+
+#: inc/starter-content.php:88
+msgid "Walk the master plan"
+msgstr ""
+
+#: inc/starter-content.php:89
+msgid "A landscaped passage connects the lobby to a residents’ garden. Ask for the site plan to compare daylight and outlook by floor."
+msgstr ""
+
+#: inc/starter-content.php:94
+msgid "Courtyard One"
+msgstr ""
+
+#: inc/starter-content.php:94
+msgid "$345000 · 1 bed · Ground floor"
+msgstr ""
+
+#: inc/starter-content.php:95
+msgid "Terrace Two"
+msgstr ""
+
+#: inc/starter-content.php:95
+msgid "$560000 · 2 beds · West facing"
+msgstr ""
+
+#: inc/starter-content.php:96
+msgid "Sky Three"
+msgstr ""
+
+#: inc/starter-content.php:96
+msgid "$845000 · 3 beds · Roof deck"
+msgstr ""
+
+#: inc/starter-content.php:99
+msgid "White balconies on a modern apartment building"
+msgstr ""
+
+#: inc/starter-content.php:102
+#: inc/starter-content.php:127
+msgid "Penthouse windows in the evening light"
+msgstr ""
+
+#: inc/starter-content.php:109
+msgid "Private estates"
+msgstr ""
+
+#: inc/starter-content.php:110
+msgid "Exceptional homes, quietly offered"
+msgstr ""
+
+#: inc/starter-content.php:111
+msgid "Browse a small collection of architect-designed homes. Private tours are arranged around your travel plans."
+msgstr ""
+
+#: inc/starter-content.php:112
+msgid "Request a private tour"
+msgstr ""
+
+#: inc/starter-content.php:113
+msgid "Beyond the gates"
+msgstr ""
+
+#: inc/starter-content.php:114
+msgid "Follow the coastal road to secluded garden properties or stay near the marina for terraces overlooking the evening skyline."
+msgstr ""
+
+#: inc/starter-content.php:119
+msgid "Cove Villa"
+msgstr ""
+
+#: inc/starter-content.php:119
+msgid "$1850000 · 4 beds · Sea view"
+msgstr ""
+
+#: inc/starter-content.php:120
+msgid "Glass Pavilion"
+msgstr ""
+
+#: inc/starter-content.php:120
+msgid "$1250000 · 3 beds · Open plan"
+msgstr ""
+
+#: inc/starter-content.php:121
+msgid "Harbor Penthouse"
+msgstr ""
+
+#: inc/starter-content.php:121
+msgid "$2100000 · 3 beds · Skyline"
+msgstr ""
+
+#: inc/starter-content.php:124
+msgid "A Mediterranean villa beside a pool at night"
+msgstr ""
+
+#: inc/starter-content.php:137
+msgid "Homes"
+msgstr ""
+
+#: inc/starter-content.php:138
+msgid "Area guide"
+msgstr ""
+
+#: inc/starter-content.php:139
+msgid "Enquiries"
+msgstr ""
+
+#: inc/starter-content.php:141
+msgid "Tell us which home caught your eye and when you could visit. We will confirm a viewing time with you."
+msgstr ""
+
+#: inc/starter-core.php:25
+#: inc/starter-core.php:26
+#: inc/starter-screen.php:22
+#: inc/starter-screen.php:116
+msgid "Starter Sites"
+msgstr ""
+
+#: inc/starter-core.php:233
+msgctxt "Title of the posts page created on activation"
+msgid "Blog"
+msgstr ""
+
+#: inc/starter-core.php:261
+#: inc/starter-core.php:272
+#: inc/starter-core.php:301
+msgid "The starter styles could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:441
+msgid "A template part could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:473
+msgid "A required starter section is missing or contains a circular reference."
+msgstr ""
+
+#: inc/starter-core.php:477
+msgid "A required starter section is empty."
+msgstr ""
+
+#: inc/starter-core.php:499
+msgid "A required starter plugin is not active."
+msgstr ""
+
+#: inc/starter-core.php:503
+msgid "The starter page template is unavailable."
+msgstr ""
+
+#: inc/starter-core.php:510
+msgid "A starter page has no sections."
+msgstr ""
+
+#: inc/starter-core.php:520
+msgid "A starter page could not be prepared."
+msgstr ""
+
+#: inc/starter-core.php:531
+msgid "The starter style could not be loaded."
+msgstr ""
+
+#: inc/starter-core.php:551
+#: inc/starter-core.php:582
+msgid "This setup was undone. Choose a starter again to create a new site."
+msgstr ""
+
+#: inc/starter-core.php:586
+msgid "That starter site does not exist."
+msgstr ""
+
+#: inc/starter-core.php:638
+msgid "Setup stopped before it finished. Please try again."
+msgstr ""
+
+#: inc/starter-core.php:653
+#: inc/starter-core.php:831
+#: inc/starter-core.php:839
+msgid "Some setup changes could not be restored."
+msgstr ""
+
+#: inc/starter-core.php:677
+msgid "Another starter is being built. Wait for it to finish before trying again."
+msgstr ""
+
+#: inc/starter-core.php:723
+msgid "The setup recovery copy could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:780
+msgid "There is no starter setup to undo."
+msgstr ""
+
+#: inc/starter-core.php:785
+#: inc/starter-core.php:800
+msgid "Pages or design settings have changed since setup. Undo is unavailable to protect your edits. Use page and style revisions to restore individual changes."
+msgstr ""
+
+#: inc/starter-core.php:821
+msgid "This setup is no longer the latest one. Refresh the starter screen."
+msgstr ""
+
+#: inc/starter-screen.php:34
+msgid "Explore starter sites and preview your design"
+msgstr ""
+
+#: inc/starter-screen.php:40
+msgid "You cannot change this site’s design."
+msgstr ""
+
+#: inc/starter-screen.php:60
+msgid "Choose a permitted logo."
+msgstr ""
+
+#: inc/starter-screen.php:68
+msgid "Confirm the design change before applying."
+msgstr ""
+
+#: inc/starter-screen.php:72
+msgid "Reload the starter and try again."
+msgstr ""
+
+#: inc/starter-screen.php:76
+msgid "Choose a starter to continue."
+msgstr ""
+
+#: inc/starter-screen.php:118
+msgid "Your previous design and homepage have been restored."
+msgstr ""
+
+#: inc/starter-screen.php:128
+msgid "Finish your website"
+msgstr ""
+
+#: inc/starter-screen.php:129
+msgid "Edit your copy and replace photos in each page. Review the navigation and test the main action before sharing."
+msgstr ""
+
+#: inc/starter-screen.php:135
+msgid "Edit design"
+msgstr ""
+
+#: inc/starter-screen.php:136
+msgid "View website"
+msgstr ""
+
+#: inc/starter-screen.php:147
+msgid "Undo restores your previous design and homepage. New pages and samples move to Trash or drafts."
+msgstr ""
+
+#: inc/starter-screen.php:148
+msgid "Undo last setup"
+msgstr ""
+
+#: inc/starter-screen.php:156
+msgid "Choose a starting point. Customize the text, photos and design in WordPress."
+msgstr ""
+
+#: inc/starter-screen.php:163
+msgid "Personalize and preview"
+msgstr ""
+
+#: inc/starter-screen.php:177
+msgid "All starter sites"
+msgstr ""
+
+#: inc/starter-screen.php:185
+msgid "Layout"
+msgstr ""
+
+#: inc/starter-screen.php:187
+msgid "Full website"
+msgstr ""
+
+#: inc/starter-screen.php:188
+msgid "One page"
+msgstr ""
+
+#: inc/starter-screen.php:191
+msgid "Site title"
+msgstr ""
+
+#: inc/starter-screen.php:193
+msgid "Choose logo"
+msgstr ""
+
+#: inc/starter-screen.php:194
+msgid "Headline"
+msgstr ""
+
+#: inc/starter-screen.php:195
+msgid "Introduction"
+msgstr ""
+
+#: inc/starter-screen.php:199
+msgid "Details"
+msgstr ""
+
+#: inc/starter-screen.php:202
+msgid "Design and main action"
+msgstr ""
+
+#: inc/starter-screen.php:203
+msgid "Palette"
+msgstr ""
+
+#: inc/starter-screen.php:203
+msgid "Typography"
+msgstr ""
+
+#: inc/starter-screen.php:210
+msgid "Button label"
+msgstr ""
+
+#: inc/starter-screen.php:211
+msgid "External action URL (optional)"
+msgstr ""
+
+#: inc/starter-screen.php:214
+msgid "Preview page"
+msgstr ""
+
+#: inc/starter-screen.php:220
+msgid "Refresh preview"
+msgstr ""
+
+#: inc/starter-screen.php:221
+msgid "Publish new pages and apply the site title, logo, front page, navigation, header, footer and global styles. Existing pages stay available. Only the latest setup can be undone."
+msgstr ""
+
+#: inc/starter-screen.php:222
+msgid "Apply starter"
+msgstr ""
+
+#: inc/starter-screen.php:224
+msgid "Starter preview"
+msgstr ""
+
+#: inc/starter-setup.php:19
+msgid "Preview only. Links and forms are disabled. Nothing has been saved."
+msgstr ""
+
+#: inc/starter-setup.php:53
+msgid "This starter has no supporting sections."
+msgstr ""
+
+#: inc/starter-setup.php:61
+msgid "Enter a complete web address or leave the action URL empty."
+msgstr ""
+
+#: inc/starter-setup.php:106
+msgid "Choose an image you can edit in the Media Library."
+msgstr ""
+
+#: inc/starter-setup.php:180
+msgid "Header"
+msgstr ""
+
+#: inc/starter-setup.php:180
+msgid "Footer"
+msgstr ""
+
+#: inc/starter-setup.php:195
+msgid "Could not save your starter settings."
+msgstr ""
+
+#: inc/starter-setup.php:238
+msgid "Browse all listings"
+msgstr ""
+
+#: inc/starter-setup.php:250
+msgid "Activate South Listings and check your publishing permissions to add sample homes."
+msgstr ""
+
+#: inc/starter-setup.php:256
+msgid "Check the sale and rental options in South Listings."
+msgstr ""
+
+#: inc/starter-setup.php:263
+msgid "Sample agent"
+msgstr ""
+
+#: inc/starter-setup.php:300
+msgid "Also publish the three sample homes and one sample agent in South Listings."
+msgstr ""
+
+#: inc/starter-setup.php:302
+msgid "This site works without plugins. Activate South Listings before setup to include search and sample listings."
+msgstr ""
+
 #. translators: 1: the update host, 2: the list of values sent, 3: filter name.
 #: inc/updates.php:191
 #, php-format
-msgid ""
-"South checks %1$s for updates twice a day and sends %2$s. No personal data "
-"and no site name is sent, and the identifier is a one-way hash. Add the %3$s "
-"filter to switch it off."
+msgid "South checks %1$s for updates twice a day and sends %2$s. No personal data and no site name is sent, and the identifier is a one-way hash. Add the %3$s filter to switch it off."
 msgstr ""
 
 #: inc/updates.php:195
-msgid ""
-"The South Listings plugin checks the same host for its own updates, sends "
-"the same values, and is switched off by the same filter."
+msgid "The South Listings plugin checks the same host for its own updates, sends the same values, and is switched off by the same filter."
+msgstr ""
+
+#: patterns/about.php
+msgctxt "Pattern title"
+msgid "About the agency"
+msgstr ""
+
+#: patterns/about.php
+msgctxt "Pattern description"
+msgid "The agency's story with a photograph, beside a slider of featured homes (shown when South Listings is active)."
+msgstr ""
+
+#: patterns/contact.php
+msgctxt "Pattern title"
+msgid "Contact: office hours and form"
+msgstr ""
+
+#: patterns/contact.php
+msgctxt "Pattern description"
+msgid "Office hours, phone, email and address beside the enquiry form."
+msgstr ""
+
+#: patterns/featured-properties.php
+msgctxt "Pattern title"
+msgid "Featured properties grid"
+msgstr ""
+
+#: patterns/featured-properties.php
+msgctxt "Pattern description"
+msgid "Six homes marked Featured, three to a row, each card with its tag, price, address and facts. Needs the South Listings plugin; without it the section is not shown."
+msgstr ""
+
+#: patterns/footer.php
+msgctxt "Pattern title"
+msgid "Footer"
+msgstr ""
+
+#: patterns/footer.php
+msgctxt "Pattern description"
+msgid "Four columns on a darkened photograph: about, office hours, links and featured homes, with a copyright line."
+msgstr ""
+
+#: patterns/header.php
+msgctxt "Pattern title"
+msgid "Header"
+msgstr ""
+
+#: patterns/header.php
+msgctxt "Pattern description"
+msgid "The black top bar with the office email and phone, then the logo, menu, search and the dark mode switch over the first photograph."
+msgstr ""
+
+#: patterns/hero-single.php
+msgctxt "Pattern title"
+msgid "Hero photograph with property search"
+msgstr ""
+
+#: patterns/hero-single.php
+msgctxt "Pattern description"
+msgid "One full-height photograph with the title on a black band and the property search overlapping it."
+msgstr ""
+
+#: patterns/hero.php
+msgctxt "Pattern title"
+msgid "Hero slider with property search"
+msgstr ""
+
+#: patterns/hero.php
+msgctxt "Pattern description"
+msgid "Three full-height photographs that fade from one to the next, each with an uppercase title on a black band, and the property search box overlapping their lower edge."
+msgstr ""
+
+#: patterns/hidden-404.php
+msgctxt "Pattern title"
+msgid "Not found content"
+msgstr ""
+
+#: patterns/hidden-404.php
+msgctxt "Pattern description"
+msgid "What a visitor sees when nothing is at the address."
+msgstr ""
+
+#: patterns/hidden-banner-404.php
+msgctxt "Pattern title"
+msgid "Not found banner"
+msgstr ""
+
+#: patterns/hidden-banner-404.php
+msgctxt "Pattern description"
+msgid "The banner over the not-found page."
+msgstr ""
+
+#: patterns/hidden-banner-archive.php
+msgctxt "Pattern title"
+msgid "Archive banner"
+msgstr ""
+
+#: patterns/hidden-banner-archive.php
+msgctxt "Pattern description"
+msgid "The photograph an archive title sits on."
+msgstr ""
+
+#: patterns/hidden-banner-blog.php
+msgctxt "Pattern title"
+msgid "Journal banner"
+msgstr ""
+
+#: patterns/hidden-banner-blog.php
+msgctxt "Pattern description"
+msgid "The heading of the posts page."
+msgstr ""
+
+#: patterns/hidden-banner-listings.php
+msgctxt "Pattern title"
+msgid "Listings banner"
+msgstr ""
+
+#: patterns/hidden-banner-listings.php
+msgctxt "Pattern description"
+msgid "The banner over the property listings."
+msgstr ""
+
+#: patterns/hidden-banner-page.php
+msgctxt "Pattern title"
+msgid "Page banner"
+msgstr ""
+
+#: patterns/hidden-banner-page.php
+msgctxt "Pattern description"
+msgid "The photograph a page title sits on, on its black band."
+msgstr ""
+
+#: patterns/hidden-banner-post.php
+msgctxt "Pattern title"
+msgid "Post banner"
+msgstr ""
+
+#: patterns/hidden-banner-post.php
+msgctxt "Pattern description"
+msgid "The banner over a single post; the post title below is the page's heading."
+msgstr ""
+
+#: patterns/hidden-banner-property.php
+msgctxt "Pattern title"
+msgid "Property banner"
+msgstr ""
+
+#: patterns/hidden-banner-property.php
+msgctxt "Pattern description"
+msgid "The banner over a single property; its title below is the page's heading."
+msgstr ""
+
+#: patterns/hidden-banner-search.php
+msgctxt "Pattern title"
+msgid "Search banner"
+msgstr ""
+
+#: patterns/hidden-banner-search.php
+msgctxt "Pattern description"
+msgid "The photograph search results sit under."
+msgstr ""
+
+#: patterns/hidden-comments.php
+msgctxt "Pattern title"
+msgid "Comments"
+msgstr ""
+
+#: patterns/hidden-comments.php
+msgctxt "Pattern description"
+msgid "The comments and the reply form under a single post."
+msgstr ""
+
+#: patterns/hidden-listings-results.php
+msgctxt "Pattern title"
+msgid "Listing results"
+msgstr ""
+
+#: patterns/hidden-listings-results.php
+msgctxt "Pattern description"
+msgid "The results line, view and order controls, the cards and the page numbers."
+msgstr ""
+
+#: patterns/hidden-post-meta.php
+msgctxt "Pattern title"
+msgid "Post meta"
+msgstr ""
+
+#: patterns/hidden-post-meta.php
+msgctxt "Pattern description"
+msgid "Author and categories under a post title."
+msgstr ""
+
+#: patterns/hidden-posts-list.php
+msgctxt "Pattern title"
+msgid "Journal list"
+msgstr ""
+
+#: patterns/hidden-posts-list.php
+msgctxt "Pattern description"
+msgid "The post list used by the journal, archives and search."
+msgstr ""
+
+#: patterns/hidden-property.php
+msgctxt "Pattern title"
+msgid "Single property"
+msgstr ""
+
+#: patterns/hidden-property.php
+msgctxt "Pattern description"
+msgid "One home: its photographs, price, title, address, description, facts, features, the agent and the map."
+msgstr ""
+
+#: patterns/journal.php
+msgctxt "Pattern title"
+msgid "Journal: latest three posts"
+msgstr ""
+
+#: patterns/journal.php
+msgctxt "Pattern description"
+msgid "The three newest journal posts, each with its photograph, date, title and a Read More button."
+msgstr ""
+
+#: patterns/latest-properties.php
+msgctxt "Pattern title"
+msgid "Latest properties"
+msgstr ""
+
+#: patterns/latest-properties.php
+msgctxt "Pattern description"
+msgid "The three newest listings in one row. Needs the South Listings plugin."
+msgstr ""
+
+#: patterns/map.php
+msgctxt "Pattern title"
+msgid "Map (loads on request)"
+msgstr ""
+
+#: patterns/map.php
+msgctxt "Pattern description"
+msgid "An address card with a Show map button: nothing is loaded from OpenStreetMap until a visitor asks for it, and Open in maps works without JavaScript."
+msgstr ""
+
+#: patterns/page-about.php
+msgctxt "Pattern title"
+msgid "Page: about"
+msgstr ""
+
+#: patterns/page-about.php
+msgctxt "Pattern description"
+msgid "The about page: the search box, the agency's story, the rentals call to action and the team."
+msgstr ""
+
+#: patterns/page-contact.php
+msgctxt "Pattern title"
+msgid "Page: contact"
+msgstr ""
+
+#: patterns/page-contact.php
+msgctxt "Pattern description"
+msgid "The contact page: office hours, phone and address beside the enquiry form, then the map."
+msgstr ""
+
+#: patterns/page-home.php
+msgctxt "Pattern title"
+msgid "Page: home"
+msgstr ""
+
+#: patterns/page-home.php
+msgctxt "Pattern description"
+msgid "The home page: the hero slider and search, featured homes, the rentals call to action, testimonials and the founder's note."
+msgstr ""
+
+#: patterns/property-search.php
+msgctxt "Pattern title"
+msgid "Property search box"
+msgstr ""
+
+#: patterns/property-search.php
+msgctxt "Pattern description"
+msgid "The search box with its brown tab. Place it straight after a banner or photograph and it overlaps the edge. Without the South Listings plugin it searches the site."
+msgstr ""
+
+#: patterns/realtor-note.php
+msgctxt "Pattern title"
+msgid "Realtor's note"
+msgstr ""
+
+#: patterns/realtor-note.php
+msgctxt "Pattern description"
+msgid "The founder's note on a pale band, with his number, email and signature beside his portrait."
+msgstr ""
+
+#: patterns/rent-cta.php
+msgctxt "Pattern title"
+msgid "Call to action: rentals"
+msgstr ""
+
+#: patterns/rent-cta.php
+msgctxt "Pattern description"
+msgid "A fixed photograph under a dark veil with an uppercase question, an italic line and a button."
+msgstr ""
+
+#: patterns/sidebar.php
+msgctxt "Pattern title"
+msgid "Journal sidebar"
+msgstr ""
+
+#: patterns/sidebar.php
+msgctxt "Pattern description"
+msgid "Search, archive, categories and a featured home beside the journal."
+msgstr ""
+
+#: patterns/team.php
+msgctxt "Pattern title"
+msgid "Team"
+msgstr ""
+
+#: patterns/team.php
+msgctxt "Pattern description"
+msgid "Three realtors with portraits, direct numbers and email addresses."
+msgstr ""
+
+#: patterns/testimonials.php
+msgctxt "Pattern title"
+msgid "Testimonials"
+msgstr ""
+
+#: patterns/testimonials.php
+msgctxt "Pattern description"
+msgid "Three client quotes, the middle one in focus; the arrows bring the next one to the centre."
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-south.json
+#: styles/colors/colors-2-terracotta.json
+#: styles/colors/colors-3-olive.json
+#: styles/colors/colors-4-harbour.json
+#: styles/colors/colors-5-sage.json
+#: styles/colors/colors-6-charcoal.json
+#: styles/colors/colors-7-midnight.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Base"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-south.json
+#: styles/colors/colors-2-terracotta.json
+#: styles/colors/colors-3-olive.json
+#: styles/colors/colors-4-harbour.json
+#: styles/colors/colors-5-sage.json
+#: styles/colors/colors-6-charcoal.json
+#: styles/colors/colors-7-midnight.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Surface"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-south.json
+#: styles/colors/colors-2-terracotta.json
+#: styles/colors/colors-3-olive.json
+#: styles/colors/colors-4-harbour.json
+#: styles/colors/colors-5-sage.json
+#: styles/colors/colors-6-charcoal.json
+#: styles/colors/colors-7-midnight.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Panel"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-south.json
+#: styles/colors/colors-2-terracotta.json
+#: styles/colors/colors-3-olive.json
+#: styles/colors/colors-4-harbour.json
+#: styles/colors/colors-5-sage.json
+#: styles/colors/colors-6-charcoal.json
+#: styles/colors/colors-7-midnight.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Contrast"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-south.json
+#: styles/colors/colors-2-terracotta.json
+#: styles/colors/colors-3-olive.json
+#: styles/colors/colors-4-harbour.json
+#: styles/colors/colors-5-sage.json
+#: styles/colors/colors-6-charcoal.json
+#: styles/colors/colors-7-midnight.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Copy"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-south.json
+#: styles/colors/colors-2-terracotta.json
+#: styles/colors/colors-3-olive.json
+#: styles/colors/colors-4-harbour.json
+#: styles/colors/colors-5-sage.json
+#: styles/colors/colors-6-charcoal.json
+#: styles/colors/colors-7-midnight.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Muted"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-south.json
+#: styles/colors/colors-2-terracotta.json
+#: styles/colors/colors-3-olive.json
+#: styles/colors/colors-4-harbour.json
+#: styles/colors/colors-5-sage.json
+#: styles/colors/colors-6-charcoal.json
+#: styles/colors/colors-7-midnight.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-south.json
+#: styles/colors/colors-2-terracotta.json
+#: styles/colors/colors-3-olive.json
+#: styles/colors/colors-4-harbour.json
+#: styles/colors/colors-5-sage.json
+#: styles/colors/colors-6-charcoal.json
+#: styles/colors/colors-7-midnight.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-south.json
+#: styles/colors/colors-2-terracotta.json
+#: styles/colors/colors-3-olive.json
+#: styles/colors/colors-4-harbour.json
+#: styles/colors/colors-5-sage.json
+#: styles/colors/colors-6-charcoal.json
+#: styles/colors/colors-7-midnight.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Primary text"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-south.json
+#: styles/colors/colors-2-terracotta.json
+#: styles/colors/colors-3-olive.json
+#: styles/colors/colors-4-harbour.json
+#: styles/colors/colors-5-sage.json
+#: styles/colors/colors-6-charcoal.json
+#: styles/colors/colors-7-midnight.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Dark"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-south.json
+#: styles/colors/colors-2-terracotta.json
+#: styles/colors/colors-3-olive.json
+#: styles/colors/colors-4-harbour.json
+#: styles/colors/colors-5-sage.json
+#: styles/colors/colors-6-charcoal.json
+#: styles/colors/colors-7-midnight.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Divider"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-south.json
+#: styles/colors/colors-2-terracotta.json
+#: styles/colors/colors-3-olive.json
+#: styles/colors/colors-4-harbour.json
+#: styles/colors/colors-5-sage.json
+#: styles/colors/colors-6-charcoal.json
+#: styles/colors/colors-7-midnight.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Overlay"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-south.json
+#: styles/colors/colors-2-terracotta.json
+#: styles/colors/colors-3-olive.json
+#: styles/colors/colors-4-harbour.json
+#: styles/colors/colors-5-sage.json
+#: styles/colors/colors-6-charcoal.json
+#: styles/colors/colors-7-midnight.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "On dark"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-south.json
+#: styles/colors/colors-2-terracotta.json
+#: styles/colors/colors-3-olive.json
+#: styles/colors/colors-4-harbour.json
+#: styles/colors/colors-5-sage.json
+#: styles/colors/colors-6-charcoal.json
+#: styles/colors/colors-7-midnight.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "On primary"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Open Sans"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Playfair Display"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Montserrat"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "System"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Tiny"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "X Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "XX Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Huge"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "20"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "30"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "40"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "50"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "60"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "70"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Search box"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Card hover"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page without banner"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page with sidebar"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Journal sidebar"
+msgstr ""
+
+#: styles/colors/colors-1-south.json
+msgctxt "Style variation name"
+msgid "South"
+msgstr ""
+
+#: styles/colors/colors-2-terracotta.json
+msgctxt "Style variation name"
+msgid "Terracotta"
+msgstr ""
+
+#: styles/colors/colors-3-olive.json
+msgctxt "Style variation name"
+msgid "Olive"
+msgstr ""
+
+#: styles/colors/colors-4-harbour.json
+msgctxt "Style variation name"
+msgid "Harbour"
+msgstr ""
+
+#: styles/colors/colors-5-sage.json
+msgctxt "Style variation name"
+msgid "Sage"
+msgstr ""
+
+#: styles/colors/colors-6-charcoal.json
+msgctxt "Style variation name"
+msgid "Charcoal"
+msgstr ""
+
+#: styles/colors/colors-7-midnight.json
+msgctxt "Style variation name"
+msgid "Midnight"
+msgstr ""
+
+#: styles/colors/colors-8-graphite.json
+msgctxt "Style variation name"
+msgid "Graphite"
+msgstr ""
+
+#: styles/typography/type-1-open-sans.json
+msgctxt "Style variation name"
+msgid "Open Sans"
+msgstr ""
+
+#: styles/typography/type-2-playfair.json
+msgctxt "Style variation name"
+msgid "Playfair Display headings, Open Sans text"
+msgstr ""
+
+#: styles/typography/type-3-montserrat.json
+msgctxt "Style variation name"
+msgid "Montserrat headings, Open Sans text"
+msgstr ""
+
+#: styles/typography/type-4-montserrat-all.json
+msgctxt "Style variation name"
+msgid "Montserrat throughout"
+msgstr ""
+
+#: styles/typography/type-5-system.json
+msgctxt "Style variation name"
+msgid "System fonts"
 msgstr ""

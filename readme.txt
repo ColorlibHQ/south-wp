@@ -1,9 +1,9 @@
 === South ===
 Contributors: colorlib
 Requires at least: 6.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -36,6 +36,22 @@ The South Listings plugin uses the same host and the same filter.
 2. Plugins > Add New > Upload Plugin, choose south-listings.zip, activate.
 3. Properties > Demo content > Import demo content, for the template's nine homes, three agents and three journal posts.
 
+== Guided starter sites ==
+
+Choose Appearance > Starter Sites. Pick a full website or one page, edit
+the title, logo, main action and cards, then preview your pages. An optional
+external action URL replaces the main button destination.
+
+Available designs (5): Real estate agency, Independent agent, Rental homes, New development, Private estates.
+
+Applying a starter publishes new pages and changes site-wide styles, template
+parts and navigation. Review on a staging site first. Your old pages remain.
+Use Finish your website to open the pages or the Site Editor. Undo is available
+for the last setup until you edit its content or design. New content moves
+to Trash or drafts. An update alone does not apply a starter.
+
+The editable Homes page works without plugins. Activate the separate free South Listings plugin before setup to include property search. You can optionally create three published sample properties and a sample agent. Replace all examples, add property photos and check enquiry routing. Edited sample records prevent Undo. Keep South Listings enabled until after Undo.
+
 == Frequently Asked Questions ==
 
 = Where do I change the phone number and email in the header and footer? =
@@ -52,10 +68,15 @@ add_filter( 'south_enable_dark_mode', '__return_false' ); and add_filter( 'south
 
 == Changelog ==
 
+= 1.1.0 =
+* Add 5 guided starter designs, full and one-page imports, personalized previews, native navigation, page editing links and guarded Undo.
+
 = 1.0.0 =
 * First release, built from the South 3.0.0 HTML template.
 
 == Copyright ==
+
+Starter property photographs (photo-*.jpg) come from the bundled South Listings demo image collection under the Unsplash License, https://unsplash.com/license.
 
 South WordPress Theme, Copyright 2026 Colorlib.
 South is distributed under the terms of the GNU GPL v2 or later.
