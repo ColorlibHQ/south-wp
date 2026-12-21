@@ -3,7 +3,7 @@ Contributors: colorlib
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -67,6 +67,9 @@ It shows homes marked Featured, and needs the South Listings plugin. Without it 
 add_filter( 'south_enable_dark_mode', '__return_false' ); and add_filter( 'south_hero_autoplay', '__return_false' );
 
 == Changelog ==
+
+= 1.1.1 =
+* Add Appearance → Share your site. Administrators can opt in to a private Colorlib review, check status and withdraw without a plugin.
 
 = 1.1.0 =
 * Add 5 guided starter designs, full and one-page imports, personalized previews, native navigation, page editing links and guarded Undo.
